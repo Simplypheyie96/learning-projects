@@ -81,7 +81,7 @@ p {
 .activities-list {
   display: flex; /* Places the inner divs in a row */
   justify-content: space-around;
-  gap: 10px; /* Adds space between items */
+  gap: px; /* Adds space between items */
   flex-wrap: wrap; /* Ensures responsiveness */
   width: 100%;
 }
