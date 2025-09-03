@@ -19,21 +19,21 @@ body {
 
 .hero {
   display: flex;
-  flex-direction: column; /* ✅ Stacks items vertically */
-  align-items: center; /* ✅ Centers them */
-  justify-content: center; /* ✅ Centers vertically */
-  background-image: url("https://images.unsplash.com/photo-1526735334552-daff0bd6d53f?q=80&w=3871&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  background-image: url("https://www.carbonbrief.org/wp-content/uploads/2020/08/nigeriaHero-1550x804.jpg");
   background-size: cover;
   background-position: center;
-  height: 50vh; /* ✅ Full screen height */
+  height: 50vh; 
   text-align: center;
   color: #f1faee;
   padding: 40px 20px;
 }
 
 h1 {
-  display: inline-block; /* Restricts width to content size */
-  background: rgba(245, 245, 244, 0.05);
+  display: inline-block; 
+/*   background: rgba(245, 245, 244, 0.05); */
   box-shadow: 30px 40px 50px 0px rgba(0, 0, 0, 0.05);
   backdrop-filter: blur(10px);
   padding: 5px 10px;
@@ -44,8 +44,8 @@ h1 {
 h2 {
   font-size: 16px;
   font-weight: normal;
-  display: inline-block; /* Restricts width to content size */
-  background: rgba(245, 245, 244, 0.05);
+  display: inline-block; 
+/*   background: rgba(245, 245, 244, 0.05); */
   box-shadow: 30px 40px 50px 0px rgba(0, 0, 0, 0.05);
   backdrop-filter: blur(10px);
   padding: 5px 10px;
