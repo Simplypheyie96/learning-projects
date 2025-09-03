@@ -119,11 +119,11 @@ p {
 
 .card {
   width: 400px;
-  margin: 40px auto;
+  margin: 20px auto;
   padding: 20px;
   display: flex;
-  align-items: stretch;
-  gap: 20px;
+  align-items: center;
+  gap: 10px;
   background: linear-gradient(220.55deg, #ffd439 0%, #ff7a00 100%);
   color: #2b2839;
   border-bottom: 6px solid #ffd439;
