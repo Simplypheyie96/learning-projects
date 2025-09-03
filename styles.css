@@ -16,9 +16,6 @@ body {
   color: #f1faee;
 }
 
-/* img {
-  max-width: 100%;
-} */
 
 .hero {
   display: flex;
@@ -70,7 +67,7 @@ p {
 }
 
 .activities h3 {
-  width: 100%; /* Title takes full width */
+  width: 100%; 
   padding: 40px;
   margin-bottom: 0px;
   font-size: 1.5rem;
@@ -79,10 +76,10 @@ p {
 }
 
 .activities-list {
-  display: flex; /* Places the inner divs in a row */
-  justify-content: space-around;
-  gap: px; /* Adds space between items */
-  flex-wrap: wrap; /* Ensures responsiveness */
+  display: flex; 
+  justify-content: center;
+  gap: 30px; 
+  flex-wrap: wrap; 
   width: 100%;
 }
 
@@ -100,15 +97,17 @@ p {
 
 .activities-img {
   border-radius: 5px;
-  width: 280px;
+  width: 300px;
   height: auto;
   display: block;
   margin: 0 auto;
 }
 
 .avatar {
-  width: 150px;
-  height: 150px;
+  flex: 1;
+  width: 100%;
+  height: auto;
+  object-fix: cover;
   border-radius: 6px;
   border-bottom: 2px solid #e0c3fc;
   border-right: 2px solid #e0c3fc;
@@ -120,12 +119,12 @@ p {
 }
 
 .card {
-  width: 400px;
-  margin: 20px auto;
+  max-width: 800px;
+  margin: 40px auto;
   padding: 20px;
   display: flex;
-  align-items: center;
-  gap: 15px;
+  align-items: stretch;
+  gap: 20px;
   background: linear-gradient(220.55deg, #ffd439 0%, #ff7a00 100%);
   color: #2b2839;
   border-bottom: 6px solid #ffd439;
@@ -142,8 +141,10 @@ p {
 }
 
 .text-container {
-  flex: 1;
-  text-align: left;
+  flex: 2;
+  display: flex;
+  text-align: column;
+  justify-content: center;
 }
 
 .text-container h3,
