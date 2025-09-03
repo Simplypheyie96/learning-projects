@@ -16,26 +16,36 @@ body {
   color: #f1faee;
 }
 
-
 .hero {
+  position: relative; 
   display: flex;
-  flex-direction: column; 
-  align-items: center; 
-  justify-content: center; 
-  background-image: url("https://images.adsttc.com/media/images/5d4b/fbad/284d/d131/c200/00c3/newsletter/open-uri20190808-19972-1cifqrb.jpg?1565260689");
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url("https://www.carbonbrief.org/wp-content/uploads/2020/08/nigeriaHero-1550x804.jpg");
   background-size: cover;
   background-position: center;
-  height: 50vh; 
+  height: 50vh;
   text-align: center;
   color: #f1faee;
   padding: 40px 20px;
 }
 
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
 h1 {
   display: inline-block; 
-/*   background: rgba(245, 245, 244, 0.05); */
-  box-shadow: 30px 40px 50px 0px rgba(0, 0, 0, 0.05);
-/*   backdrop-filter: blur(10px); */
+  position: relative;  
+  z-index: 2;
   padding: 5px 10px;
   border-radius: 5px;
   margin: 5px 0 10px 0;
@@ -45,12 +55,12 @@ h2 {
   font-size: 16px;
   font-weight: normal;
   display: inline-block; 
-/*   background: rgba(245, 245, 244, 0.05); */
-  box-shadow: 30px 40px 50px 0px rgba(0, 0, 0, 0.05);
-/*   backdrop-filter: blur(10px); */
+  position: relative;  
+  z-index: 2;
   padding: 5px 10px;
   border-radius: 5px;
   margin: 5px 0 10px 0;
+
 }
 
 p {
@@ -59,7 +69,7 @@ p {
 
 .activities {
   display: flex;
-  flex-direction: column; /* Stacks the title on top */
+  flex-direction: column; 
   align-items: center;
   background: #0a0a0a;
   padding: 40px 10px 80px 10px;
