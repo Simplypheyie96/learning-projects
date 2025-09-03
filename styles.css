@@ -78,7 +78,7 @@ p {
 .activities-list {
   display: flex; 
   justify-content: center;
-  gap: 30px; 
+  gap: 50px; 
   flex-wrap: wrap; 
   width: 100%;
 }
@@ -140,10 +140,8 @@ p {
 }
 
 .text-container {
-  flex: 2;
-  display: flex;
-  text-align: column;
-  justify-content: center;
+  flex: 1;
+  text-align: left;
 }
 
 .text-container h3,
