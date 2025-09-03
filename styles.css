@@ -134,8 +134,8 @@ p {
   display: flex;
   align-items: center;
   gap: 10px;
-background: ##FFFFFF;
-background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(0, 0, 0, 1) 100%);
+background: linear-gradient(45deg, rgba(66, 169, 157, 1.000) 0.000%, rgba(34, 81, 71, 1.000) 50.000%, rgba(125, 192, 105, 1.000) 100.000%);
+  color: #2b2839;
   border-bottom: 6px solid #ffffff;
   border-radius: 8px;
   text-align: left;
