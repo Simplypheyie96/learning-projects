@@ -1,0 +1,162 @@
+body {
+  text-align: center;
+  font-family: "Satisfy", cursive;
+  background: linear-gradient(220.55deg, #ffed46 0%, #ff7ec7 100%);
+  color: #000000;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 6px solid #f19aa1;
+  margin-bottom: 10px;
+}
+
+#bday-age {
+  background: #f19aa1;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin: 5px 0 10px 0;
+}
+
+#bday-date {
+  margin: 0;
+  background: #f19aa1;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gift-section {
+  margin-top: 50px;
+}
+
+.gift-title {
+  margin-bottom: 10px;
+}
+
+.gift-hint {
+  margin-top: 0;
+}
+
+#gift-img-cheers {
+  height: 200px;
+}
+
+.gift-img {
+  position: relative;
+  margin: 20px auto;
+  max-width: 400px;
+  height: 400px;
+  border: 6px solid #f19aa1;
+  border-radius: 10px;
+  background-image: url("images/gift-img.jpeg");
+  background-size: cover;
+}
+
+#gift-img-happy:hover .loading-spinner,
+#gift-img-hot:hover .loading-spinner,
+#gift-img-genius:hover .loading-spinner,
+#gift-img-badass:hover .loading-spinner,
+#gift-img-cheers:hover .loading-spinner {
+  display: block;
+}
+
+#gift-img-happy:hover,
+#gift-img-hot:hover,
+#gift-img-genius:hover,
+#gift-img-badass:hover,
+#gift-img-cheers:hover {
+  background-image: var(--gif-url);
+}
+
+#gift-img-happy {
+  --gif-url: url("images/Happy-Lisa.gif");
+}
+
+#gift-img-hot {
+  --gif-url: url("images/omg-lisa.gif");
+}
+
+#gift-img-genius {
+  --gif-url: url("images/smart-lisa.gif");
+}
+
+#gift-img-badass {
+  --gif-url: url("images/badass-lisa.gif");
+}
+
+#gift-img-cheers {
+  --gif-url: url("images/Cheers-bp.gif");
+}
+
+#footer {
+  font-style: italic;
+  width: 400px;
+  margin: 40px auto 20px;
+}
+
+a {
+  color: black;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
+
+.loading-spinner {
+  display: none;
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #f19aa1;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* Modify the loading spinner display logic */
+.gift-img:hover .loading-spinner {
+  display: block;
+}
+
+/* Add these new rules to hide the spinner once the background image loads */
+.gift-img.loaded .loading-spinner {
+  display: none !important;
+}
+
+/* Add JavaScript to handle the loading */
